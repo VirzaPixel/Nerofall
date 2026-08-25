@@ -1,0 +1,11 @@
+Altocumulus
+Altostratus
+Cirroculumulus
+Cirrostratus
+Cirrus
+Contrails
+Cumulonimbus
+Cumulus
+Nimbostratus
+Stratocumulus
+Stratus

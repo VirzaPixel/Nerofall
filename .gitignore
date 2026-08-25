@@ -1,0 +1,75 @@
+# === Root Nerofall Monorepo ===
+
+# Python / ML
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+*.egg
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.jupyter/
+
+# Dataset & large files - JANGAN PUSH (385MB)
+dataset/
+data_model/runs/
+data_model/weights/*.pt
+data_model/weights/*.onnx
+**/*.pt
+**/*.onnx
+**/*.weights
+**/*.zip
+**/*.tar.gz
+
+# Script outputs
+script/__pycache__/
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+config/secrets.yaml
+
+# Flutter subproject sudah punya .gitignore sendiri, tapi double-ignore build artifacts:
+nerofall_mobile/.dart_tool/
+nerofall_mobile/build/
+nerofall_mobile/.flutter-plugins-dependencies
+nerofall_mobile/android/local.properties
+nerofall_mobile/android/app/*.jks
+nerofall_mobile/android/app/*.keystore
+
+# Node
+node_modules/
+
+# Large model backups
+**/*.bak
+**/*.tflite.bak
+
+/dataset
+/script
+/nerofall_mobile/PLANNING

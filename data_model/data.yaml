@@ -1,0 +1,19 @@
+path: /content/gdrive/MyDrive/Colab_Notebooks_Cloud_Classification/Dataset/dataset
+train: train
+val: val
+test: test
+
+nc: 11
+
+names:
+0: Altocumulus
+1: Altostratus
+2: Cirroculumulus
+3: Cirrostratus
+4: Cirrus
+5: Contrails
+6: Cumulonimbus
+7: Cumulus
+8: Nimbostratus
+9: Stratocumulus
+10: Stratus
